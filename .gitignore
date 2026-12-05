@@ -1,5 +1,6 @@
 *.txt
 *.exe
+test.py
 .vscode/settings.json
 
 __pycache__/
