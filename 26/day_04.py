@@ -1,14 +1,14 @@
-from itertools import cycle, chain
+from itertools import chain
 
 def solve_barcode(barcode):
     for i in range(1, len(barcode) + 1):
         candidate = ['?'] * i
         searching = True
         while searching:
-            for j, p in enumerate(zip(barcode, cycle(candidate))):
-                if p[0] != p[1] and p[0] != '?':
-                    if p[1] == '?':
-                        candidate[j % i] = p[0]
+            for j, b in enumerate(barcode):
+                if b != candidate[j % i] and b != '?':
+                    if candidate[j % i] == '?':
+                        candidate[j % i] = b
                         break
                     else:
                         searching = False
