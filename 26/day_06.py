@@ -93,4 +93,4 @@ y_diff = 30 - coordinates[1][1]
 for key in coordinates:
     coordinates[key] = (coordinates[key][0] + x_diff, coordinates[key][1] + y_diff)
 
-print(f'Part 1: {grid[int(n/2)][int(n/2)][0]}\nPart 2: {coordinates[2026]}')
+print(f'Part 1: {grid[int(n/2)][int(n/2)][0]}\nPart 2: {coordinates[2026][0]},{coordinates[2026][1]}')
